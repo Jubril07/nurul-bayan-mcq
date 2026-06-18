@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nurul Bayyan | Simple Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container" id="app">
+    <!-- START VIEW -->
+    <div id="startView" class="screen active">
+      <div class="quiz-header">
+        <h1>📖 Nurul Bayyan Quiz</h1>
+        <p>Enter your details and pick one or more sections to take.</p>
+      </div>
+      <div class="start-card">
+        <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;">
+          <input id="userName" placeholder="Your name" style="padding:8px;border-radius:8px;border:1px solid #ccc;width:220px;" />
+          <input id="userClass" placeholder="Class" style="padding:8px;border-radius:8px;border:1px solid #ccc;width:120px;" />
+        </div>
+        <div style="margin-top:12px;text-align:left;">
+          <strong>Select Sections (multi-select allowed):</strong>
+          <div id="sectionsContainer" style="margin-top:8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;"></div>
+        </div>
+        <div style="margin-top:12px;text-align:center;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+          <button id="startBtn" class="primary-btn">Start Quiz</button>
+        </div>
+        <div style="margin-top:12px;">
+          <!-- <strong>Saved Subjects:</strong> -->
+          <div id="savedSubjectsList" style="margin-top:8px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUIZ VIEW -->
+    <div id="quizView" class="screen">
+      <div class="quiz-header">
+        <h1>📖 Quiz In Progress</h1>
+        <div class="timer-box" id="timerDisplay">⏱️ 90:00</div>
+        <div class="progress">Q<span id="currentQNum">1</span>/<span id="totalQNum">75</span></div>
+      </div>
+      <div class="question-card">
+        <div class="question-text" id="questionText">Loading...</div>
+        <div class="options-list" id="optionsContainer"></div>
+      </div>
+      <div class="submit-area">
+        <button id="submitBtn" class="submit-btn">✅ Submit Quiz</button>
+      </div>
+      <div class="answered-note">✔️ <span id="answeredCount">0</span> of 75 answered</div>
+    </div>
+
+    <!-- RESULT VIEW -->
+    <div id="resultView" class="screen">
+      <div class="result-header">
+        <h1>🏆 Quiz Results</h1>
+        <div class="final-score" id="finalScore">Score: 0 / 75</div>
+        <button id="restartBtn" class="restart-btn">⟳ Take Again</button>
+      </div>
+      <div id="resultsList" class="results-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
