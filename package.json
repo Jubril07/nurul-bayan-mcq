@@ -1,0 +1,12 @@
+{
+  "name": "mcq-extractor",
+  "version": "1.0.0",
+  "description": "Extract MCQ from DOCX for quiz app",
+  "main": "extract_docx.js",
+  "scripts": {
+    "extract": "node extract_docx.js"
+  },
+  "dependencies": {
+    "mammoth": "^1.4.18"
+  }
+}

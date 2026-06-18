@@ -1,0 +1,803 @@
+{
+  "sections": [
+    {
+      "name": "A: NUMBERS",
+      "questions": [
+        {
+          "text": "What number is Khamsah?",
+          "options": [
+            "3",
+            "5",
+            "7",
+            "9"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What number is 'Asharah?",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What number is 'Ishroon?",
+          "options": [
+            "20",
+            "30",
+            "40",
+            "50"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What number is Thalaathoon?",
+          "options": [
+            "13",
+            "23",
+            "30",
+            "33"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What number is Khamsoon?",
+          "options": [
+            "15",
+            "25",
+            "50",
+            "55"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What number is Mi'ah?",
+          "options": [
+            "10",
+            "100",
+            "1000",
+            "200"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What number is Mi'ataan?",
+          "options": [
+            "100",
+            "300",
+            "200",
+            "20"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What number is Thalaathumi'ah?",
+          "options": [
+            "300",
+            "30",
+            "130",
+            "230"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Arabic transliteration for 8 is:",
+          "options": [
+            "Thamaaniyah",
+            "Khamsah",
+            "Sittah",
+            "Sab'ah"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Arabic transliteration for 12 is:",
+          "options": [
+            "Ithnaa 'Ashar",
+            "'Ishroon",
+            "Ithnaan",
+            "Khamsata 'Ashar"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Arabic transliteration for 21 is:",
+          "options": [
+            "Waahid wa 'Ishroon",
+            "Ithnaan wa 'Ishroon",
+            "'Ishroon",
+            "Thalaathoon"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Arabic transliteration for 50 is:",
+          "options": [
+            "Khamsoon",
+            "Khamsah",
+            "Khamsumi'ah",
+            "Khamsata 'Ashar"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Arabic transliteration for 100 is:",
+          "options": [
+            "Mi'ataan",
+            "Alf",
+            "Mi'ah",
+            "Tis'oon"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Arabic transliteration for 200 is:",
+          "options": [
+            "Mi'ah",
+            "Mi'ataan",
+            "Thalaathumi'ah",
+            "'Ishroon"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Arabic transliteration for 300 is:",
+          "options": [
+            "Thalaathoon",
+            "Thalaathah",
+            "Thalaathumi'ah",
+            "Mi'ah"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "name": "B: NAMES OF ALLAH",
+      "questions": [
+        {
+          "text": "What is the First Name of Allah?",
+          "options": [
+            "Ar-Raheem",
+            "Allah",
+            "Al-Malik",
+            "Ar-Razzaaq"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Ar-Rahmaan means:",
+          "options": [
+            "The Most Merciful",
+            "The King",
+            "The Creator",
+            "The Provider"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Ar-Raheem means:",
+          "options": [
+            "The Especially Merciful",
+            "The Forgiver",
+            "The Strong",
+            "The Holy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Al-Malik means:",
+          "options": [
+            "The King",
+            "The Giver",
+            "The Creator",
+            "The Judge"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Al-Quddoos means:",
+          "options": [
+            "The Holy",
+            "The Strong",
+            "The Provider",
+            "The King"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "As-Salaam means:",
+          "options": [
+            "Peace",
+            "The Source of Peace",
+            "Safety",
+            "Guide"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Al-Mu'min means:",
+          "options": [
+            "The Granter of Security",
+            "The Creator",
+            "The Forgiver",
+            "The Judge"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Al-Muhaymin means:",
+          "options": [
+            "The Protector",
+            "The King",
+            "The Creator",
+            "The Merciful"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Al-'Azeez means:",
+          "options": [
+            "The Mighty",
+            "The Holy",
+            "The Giver",
+            "The Provider"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Al-Jabbaar means:",
+          "options": [
+            "The Compeller",
+            "The Creator",
+            "The Guide",
+            "The Forgiver"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "name": "C: COLOURS",
+      "questions": [
+        {
+          "text": "Colour red in Arabic is:",
+          "options": [
+            "Akhdar",
+            "Azraq",
+            "Ahmar",
+            "Abyad"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Colour blue in Arabic is:",
+          "options": [
+            "Azraq",
+            "Ahmar",
+            "Aswad",
+            "Asfar"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Colour green in Arabic is:",
+          "options": [
+            "Akhdar",
+            "Abyad",
+            "Azraq",
+            "Aswad"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Colour yellow in Arabic is:",
+          "options": [
+            "Abyad",
+            "Asfar",
+            "Ahmar",
+            "Azraq"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Colour black in Arabic is:",
+          "options": [
+            "Abyad",
+            "Aswad",
+            "Ahmar",
+            "Akhdar"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Colour white in Arabic is:",
+          "options": [
+            "Abyad",
+            "Asfar",
+            "Aswad",
+            "Azraq"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "name": "D: ANIMALS & VOCABULARY",
+      "questions": [
+        {
+          "text": "Cat in Arabic is:",
+          "options": [
+            "Kalb",
+            "Qittah",
+            "Hisan",
+            "Samakah"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Dog in Arabic is:",
+          "options": [
+            "Kalb",
+            "Qittah",
+            "Asad",
+            "Taa'ir"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Horse in Arabic is:",
+          "options": [
+            "Hisan",
+            "Kalb",
+            "Samakah",
+            "Baab"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Bird in Arabic is:",
+          "options": [
+            "Taa'ir",
+            "Asad",
+            "Hisan",
+            "Qalam"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Fish in Arabic is:",
+          "options": [
+            "Bayt",
+            "Samakah",
+            "Kitaab",
+            "Madrasah"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Lion in Arabic is:",
+          "options": [
+            "Asad",
+            "Hisan",
+            "Kalb",
+            "Taa'ir"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Book in Arabic is:",
+          "options": [
+            "Qalam",
+            "Kitaab",
+            "Baab",
+            "Bayt"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Pen in Arabic is:",
+          "options": [
+            "Bayt",
+            "Madrasah",
+            "Qalam",
+            "Kitaab"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Door in Arabic is:",
+          "options": [
+            "Baab",
+            "Bayt",
+            "Qittah",
+            "Qalam"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "House in Arabic is:",
+          "options": [
+            "Baab",
+            "Bayt",
+            "Kitaab",
+            "Madrasah"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "School in Arabic is:",
+          "options": [
+            "Masjid",
+            "Madrasah",
+            "Bayt",
+            "Baab"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "name": "E: ISLAMIC KNOWLEDGE",
+      "questions": [
+        {
+          "text": "How many pillars of Islam are there?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How many daily prayers do Muslims perform?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who is the Final Prophet?",
+          "options": [
+            "Musa (AS)",
+            "Isa (AS)",
+            "Muhammad (Sallallahu 'Alayhi wa Sallam)",
+            "Nuh (AS)"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the Holy Book of Islam?",
+          "options": [
+            "Tawrah",
+            "Injeel",
+            "Qur'an",
+            "Zabur"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "In which city was Prophet Muhammad (Sallallahu 'Alayhi wa Sallam) born?",
+          "options": [
+            "Madinah",
+            "Taif",
+            "Makkah",
+            "Jerusalem"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the first month of the Islamic calendar?",
+          "options": [
+            "Ramadan",
+            "Muharram",
+            "Safar",
+            "Rajab"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "On which night was the Qur'an first revealed?",
+          "options": [
+            "Laylatul Qadr",
+            "Isra",
+            "Arafah",
+            "Ashura"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which angel brought revelation?",
+          "options": [
+            "Mikail",
+            "Israfil",
+            "Jibril",
+            "Malak al-Mawt"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "name": "F: SEERAH",
+      "questions": [
+        {
+          "text": "Who was the first wife of the Prophet (Sallallahu 'Alayhi wa Sallam)?",
+          "options": [
+            "Aishah",
+            "Khadijah",
+            "Hafsah",
+            "Zaynab"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "In which cave did the first revelation occur?",
+          "options": [
+            "Thawr",
+            "Hira",
+            "Uhud",
+            "Quba"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What title was the Prophet known by before Prophethood?",
+          "options": [
+            "Al-Amin",
+            "Al-Qawi",
+            "Al-Hakim",
+            "Al-Malik"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "To which city did the Prophet migrate in the Hijrah?",
+          "options": [
+            "Makkah",
+            "Taif",
+            "Madinah",
+            "Tabuk"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "The Prophet's father was:",
+          "options": [
+            "Abu Talib",
+            "Abdullah",
+            "Hamzah",
+            "Abbas"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "The Prophet's mother was:",
+          "options": [
+            "Fatimah",
+            "Aaminah",
+            "Khadijah",
+            "Hafsah"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "name": "G: AKHLAQ & ADHKAR",
+      "questions": [
+        {
+          "text": "Truthfulness is:",
+          "options": [
+            "Bad",
+            "Good",
+            "Optional",
+            "Unimportant"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Should Muslims respect their parents?",
+          "options": [
+            "No",
+            "Sometimes",
+            "Yes",
+            "Rarely"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What should you say after receiving a gift?",
+          "options": [
+            "Sorry",
+            "Thank you",
+            "Goodbye",
+            "Nothing"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Before entering a room we should:",
+          "options": [
+            "Run in",
+            "Seek permission",
+            "Shout",
+            "Ignore"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Should Muslims be kind to animals?",
+          "options": [
+            "No",
+            "Only pets",
+            "Yes",
+            "Sometimes"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What do we say before eating?",
+          "options": [
+            "Bismillah",
+            "SubhanAllah",
+            "Astaghfirullah",
+            "Ameen"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What do we say after eating?",
+          "options": [
+            "Alhamdulillah",
+            "Takbir",
+            "Tasbih",
+            "Salam"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which dua is recommended before sleeping?",
+          "options": [
+            "Sleeping dua",
+            "Adhan",
+            "Iqamah",
+            "Khutbah"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What do we say after waking up?",
+          "options": [
+            "Alhamdulillah",
+            "Good Night",
+            "Takbir only",
+            "Nothing"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "name": "H: HADITH & GENERAL KNOWLEDGE",
+      "questions": [
+        {
+          "text": "Actions are judged by:",
+          "options": [
+            "Intentions",
+            "Money",
+            "Age",
+            "Strength"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "The best among you are those with the best:",
+          "options": [
+            "Sports skills",
+            "Character",
+            "Wealth",
+            "Size"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Smiling is:",
+          "options": [
+            "Charity",
+            "Sinful",
+            "Optional",
+            "Disliked"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Islam teaches cleanliness.",
+          "options": [
+            "True",
+            "False",
+            "Sometimes",
+            "Rarely"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Muslims should be kind to:",
+          "options": [
+            "Everyone",
+            "Friends only",
+            "Family only",
+            "Muslims only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Fasting Ramadan is which pillar of Islam?",
+          "options": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Zakah is which pillar of Islam?",
+          "options": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How many pillars of Iman are there?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "We believe in Allah, angels, books and:",
+          "options": [
+            "Planets",
+            "Messengers",
+            "Kings",
+            "Tribes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "The language of the Qur'an is:",
+          "options": [
+            "English",
+            "Urdu",
+            "Arabic",
+            "Turkish",
+            "ANSWERS",
+            "1-B,\t 2-C,\t 3-A, \t4-C, \t5-C,\t 6-B,\t 7-C,\t 8-A,\t 9-A,\t 10-A",
+            "11-A,\t 12-A,\t 13-C,\t 14-B,\t 15-C,\t 16-B,\t 17-A,\t 18-A,\t 19-A,\t 20-A",
+            "21-B,\t 22-A,\t 23-A,\t 24-A,\t 25-A,\t 26-C,\t 27-A,\t 28-A,\t 29-B,\t 30-B",
+            "31-A,\t 32-B,\t 33-A,\t 34-A,\t 35-A,\t 36-B,\t 37-A,\t 38-B, \t39-C,\t 40-A",
+            "41-B,\t 42-B,\t 43-C,\t 44-C,\t 45-C,\t 46-C,\t 47-C, \t48-B, \t49-A,\t 50-C",
+            "51-B,\t 52-B,\t 53-A,\t 54-C,\t 55-B,\t 56-B,\t 57-B,\t 58-C,\t 59-B,\t 60-B",
+            "61-C,\t 62-A,\t 63-A,\t 64-A,\t 65-A,\t 66-A,\t 67-B,\t 68-A,\t 69-A,\t 70-A",
+            "71-D,\t 72-C,\t 73-C,\t 74-B,\t 75-C"
+          ],
+          "correct": 2
+        }
+      ]
+    }
+  ]
+}
