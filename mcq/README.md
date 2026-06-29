@@ -32,5 +32,3 @@ To regenerate `questions.json` from the DOCX:
 npm install
 node extract_docx.js
 ```
-
-Deployment options: GitHub Pages, Netlify, Vercel. Let me know which you'd like and I can push to GitHub for you.
