@@ -784,16 +784,7 @@
             "English",
             "Urdu",
             "Arabic",
-            "Turkish",
-            "ANSWERS",
-            "1-B,\t 2-C,\t 3-A, \t4-C, \t5-C,\t 6-B,\t 7-C,\t 8-A,\t 9-A,\t 10-A",
-            "11-A,\t 12-A,\t 13-C,\t 14-B,\t 15-C,\t 16-B,\t 17-A,\t 18-A,\t 19-A,\t 20-A",
-            "21-B,\t 22-A,\t 23-A,\t 24-A,\t 25-A,\t 26-C,\t 27-A,\t 28-A,\t 29-B,\t 30-B",
-            "31-A,\t 32-B,\t 33-A,\t 34-A,\t 35-A,\t 36-B,\t 37-A,\t 38-B, \t39-C,\t 40-A",
-            "41-B,\t 42-B,\t 43-C,\t 44-C,\t 45-C,\t 46-C,\t 47-C, \t48-B, \t49-A,\t 50-C",
-            "51-B,\t 52-B,\t 53-A,\t 54-C,\t 55-B,\t 56-B,\t 57-B,\t 58-C,\t 59-B,\t 60-B",
-            "61-C,\t 62-A,\t 63-A,\t 64-A,\t 65-A,\t 66-A,\t 67-B,\t 68-A,\t 69-A,\t 70-A",
-            "71-D,\t 72-C,\t 73-C,\t 74-B,\t 75-C"
+            "Turkish"
           ],
           "correct": 2
         }

@@ -77,10 +77,31 @@ const BASE_QUESTIONS = [
   { text: "The language of the Qur'an is:", options: ["English", "Urdu", "Arabic", "Turkish"], correct: 2 }
 ];
 
+function sanitizeQuestionOptions(question) {
+  const cleanedOptions = (Array.isArray(question.options) ? question.options : [])
+    .map(opt => String(opt || '').trim())
+    .filter(Boolean)
+    .filter(opt => !/^(answers?|answer\s*key|key)\b/i.test(opt))
+    .filter(opt => !/^\d+\s*[\)\.\-:]\s*[A-D]/i.test(opt))
+    .filter(opt => !(/\b\d+\s*[\)\.\-:]\s*[A-D]\b/i.test(opt) && opt.includes(',')));
+
+  if (!cleanedOptions.length) return { options: [], correct: null };
+
+  const fallbackCorrect = typeof question.correct === 'number' && question.correct >= 0 && question.correct < cleanedOptions.length
+    ? question.correct
+    : null;
+
+  return {
+    options: cleanedOptions,
+    correct: fallbackCorrect
+  };
+}
+
 function shuffleOptions(questions) {
   return questions.map(q => {
-    const correctText = q.options[q.correct];
-    const shuffledOptions = [...q.options];
+    const safeQuestion = sanitizeQuestionOptions(q);
+    const correctText = safeQuestion.options[safeQuestion.correct];
+    const shuffledOptions = [...safeQuestion.options];
     for (let i = shuffledOptions.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [shuffledOptions[i], shuffledOptions[j]] = [shuffledOptions[j], shuffledOptions[i]];
@@ -370,7 +391,8 @@ function composeActiveQuestions(sections) {
     const qs = QUESTIONS_BY_SECTION[sec] || [];
     qs.forEach(q => {
       // attach section info and shuffle options
-      const copy = { text: q.text, options: Array.isArray(q.options) ? [...q.options] : [], correct: q.correct, section: sec };
+      const safeQuestion = sanitizeQuestionOptions(q);
+      const copy = { text: q.text, options: [...safeQuestion.options], correct: safeQuestion.correct, section: sec };
       if (copy.options && copy.options.length > 1) {
         const correctText = (typeof copy.correct === 'number') ? copy.options[copy.correct] : null;
         for (let i = copy.options.length - 1; i > 0; i--) {
@@ -459,7 +481,10 @@ async function loadQuestionsFromJSON() {
     if (Array.isArray(data.sections)) {
       QUESTIONS_BY_SECTION = {};
       data.sections.forEach(s => {
-        QUESTIONS_BY_SECTION[s.name] = s.questions.map(q => ({text: q.text, options: q.options, correct: typeof q.correct === 'number' ? q.correct : null}));
+        QUESTIONS_BY_SECTION[s.name] = s.questions.map(q => {
+          const safeQuestion = sanitizeQuestionOptions(q);
+          return {text: q.text, options: safeQuestion.options, correct: typeof safeQuestion.correct === 'number' ? safeQuestion.correct : null};
+        });
       });
     }
   } catch (e) {

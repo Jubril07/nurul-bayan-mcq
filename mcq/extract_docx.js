@@ -5,6 +5,23 @@ const path = require('path');
 const infile = path.join(__dirname, 'MCQ-EDITED.docx');
 const outFile = path.join(__dirname, 'questions.json');
 
+function looksLikeAnswerKeyLine(line) {
+  const s = String(line || '').trim();
+  if (!s) return true;
+  if (/^(answers?|answer\s*key|key)\b/i.test(s)) return true;
+  if (/^\d+\s*[\)\.\-:]\s*[A-D]/i.test(s)) return true;
+  if (/\b\d+\s*[\)\.\-:]\s*[A-D]\b/i.test(s) && s.includes(',')) return true;
+  if (/\b(?:[A-D]\s*,\s*){2,}[A-D]\b/i.test(s)) return true;
+  return false;
+}
+
+function sanitizeOptions(options) {
+  return (Array.isArray(options) ? options : [])
+    .map(o => String(o || '').trim())
+    .filter(Boolean)
+    .filter(o => !looksLikeAnswerKeyLine(o));
+}
+
 async function extract() {
   if (!fs.existsSync(infile)) {
     console.error('Input DOCX not found:', infile);
@@ -49,15 +66,16 @@ async function extract() {
           const l2 = lines[j];
           // stop if next line looks like next question or section
           if (/[?]$/.test(l2) || /^Section\b/i.test(l2) || /^\d+\./.test(l2)) break;
-          // treat short lines or lines starting with A) B)
-          if (/^[A-D][\).\s-]/.test(l2) || l2.length < 80) {
+          const trimmed = l2.trim();
+          const isOptionLine = /^[A-D][\).\s-]/.test(trimmed) || (!looksLikeAnswerKeyLine(trimmed) && trimmed.length < 80 && !/^Section\b/i.test(trimmed));
+          if (isOptionLine) {
             // detect if this option line includes an explicit correct marker
-            const hasMarker = /\b(correct|ans|answer)\b|\*|✔|✓|\[x\]|\(ans\)/i.test(l2);
-            const labelMatch = l2.match(/^([A-D])[\).\s-]/i);
+            const hasMarker = /\b(correct|ans|answer)\b|\*|✔|✓|\[x\]|\(ans\)/i.test(trimmed);
+            const labelMatch = trimmed.match(/^([A-D])[\).\s-]/i);
             const label = labelMatch ? labelMatch[1].toUpperCase() : null;
             // strip leading letter markers and obvious markers for clean text
-            const cleaned = l2.replace(/^[A-D][\).\s-]+/, '').replace(/\s*\(correct\)|\s*\(ans\)|\s*\(answer\)|\s*\*|\s*✔|\s*✓|\s*\[x\]/ig, '').trim();
-            opts.push({ text: cleaned, raw: l2, label, marked: hasMarker });
+            const cleaned = trimmed.replace(/^[A-D][\).\s-]+/, '').replace(/\s*\(correct\)|\s*\(ans\)|\s*\(answer\)|\s*\*|\s*✔|\s*✓|\s*\[x\]/ig, '').trim();
+            opts.push({ text: cleaned, raw: trimmed, label, marked: hasMarker });
           } else {
             break;
           }
@@ -92,7 +110,7 @@ async function extract() {
         }
 
         // fallback: if options have labels and none marked, we still leave correct=null
-        const optTexts = opts.map(o => o.text);
+        const optTexts = sanitizeOptions(opts.map(o => o.text));
         i = j - 1;
         current.questions.push({ text: qText, options: optTexts, correct: correctIndex });
       }
